@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./banner.svg" alt="NOOHAHAHA.EXE - B.E majoring AI and Data Science" width="100%"/>
+<img src="./banner.svg" alt="CATION2005.EXE - B.E majoring AI and Data Science" width="100%"/>
 
 <br/>
 
-<a href="https://github.com/noohahaha">
+<a href="https://github.com/CATION2005">
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=1000&color=7BC74D&center=true&vCenter=true&width=700&lines=Hello%2C+world!+I'm+Nooha;B.E.+AI+%26+Data+Science+student;Growing+ideas+like+pixel+flowers" alt="Typing intro"/>
 </a>
 
@@ -40,12 +40,12 @@ Apart from technical skills, I'm also focusing on improving my soft skills.
 ## 📊 `STATS.DAT`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=noohahaha&show_icons=true&hide_border=true&bg_color=101a12&title_color=7BC74D&icon_color=B6F36B&text_color=F1EFE7" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=noohahaha&layout=compact&hide_border=true&bg_color=101a12&title_color=7BC74D&text_color=F1EFE7" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=cation2005&show_icons=true&hide_border=true&bg_color=101a12&title_color=7BC74D&icon_color=B6F36B&text_color=F1EFE7" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cation2005&layout=compact&hide_border=true&bg_color=101a12&title_color=7BC74D&text_color=F1EFE7" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=noohahaha&background=101A12&border=2F6B3A&ring=7BC74D&fire=B6F36B&currStreakLabel=F1EFE7&sideLabels=F1EFE7&currStreakNum=F1EFE7&sideNums=F1EFE7&dates=9FD98F" alt="Streak"/>
+  <img src="https://streak-stats.demolab.com?user=cation2005&background=101A12&border=2F6B3A&ring=7BC74D&fire=B6F36B&currStreakLabel=F1EFE7&sideLabels=F1EFE7&currStreakNum=F1EFE7&sideNums=F1EFE7&dates=9FD98F" alt="Streak"/>
 </p>
 
 <img src="./divider.svg" width="100%" alt=""/>
@@ -53,7 +53,7 @@ Apart from technical skills, I'm also focusing on improving my soft skills.
 ## 🐍 `CONTRIBUTIONS.SNAKE`
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/noohahaha/noohahaha/output/snake.svg" alt="Contribution snake" width="100%"/>
+  <img src="https://raw.githubusercontent.com/cation2005/cation2005/output/snake.svg" alt="Contribution snake" width="100%"/>
 </p>
 
 <img src="./divider.svg" width="100%" alt=""/>
