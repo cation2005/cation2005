@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="CATION2005.EXE - B.E majoring AI and Data Science" width="100%"/>
+<img src="./banner.svg" alt="CATION2005 - B.E majoring AI and Data Science" width="100%"/>
 
 <br/>
 
