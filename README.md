@@ -25,7 +25,7 @@ Apart from technical skills, I'm also focusing on improving my soft skills.
 
 <img src="./divider.svg" width="100%" alt=""/>
 
-## 🧰 `SKILLS.EXE`
+## `MY_SKILLS.EXE`
 
 <p>
   <img src="https://img.shields.io/badge/Python-2F6B3A?style=for-the-badge&logo=python&logoColor=B6F36B" alt="Python"/>
@@ -37,7 +37,7 @@ Apart from technical skills, I'm also focusing on improving my soft skills.
 
 <img src="./divider.svg" width="100%" alt=""/>
 
-## 📊 `STATS.DAT`
+## `MY_STATS.DAT`
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=cation2005&show_icons=true&hide_border=true&bg_color=101a12&title_color=7BC74D&icon_color=B6F36B&text_color=F1EFE7" alt="GitHub stats"/>
@@ -50,7 +50,7 @@ Apart from technical skills, I'm also focusing on improving my soft skills.
 
 <img src="./divider.svg" width="100%" alt=""/>
 
-## 🐍 `CONTRIBUTIONS.SNAKE`
+##  `MY_CONTRIBUTIONS.SNAKE`
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/cation2005/cation2005/output/snake.svg" alt="Contribution snake" width="100%"/>
